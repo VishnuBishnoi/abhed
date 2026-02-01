@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --version:*)",
+      "Bash(flutter --version:*)",
+      "Bash(npm install:*)",
+      "Bash(flutter create:*)",
+      "Bash(openspec init:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(openspec new change:*)",
+      "Bash(openspec status:*)",
+      "Bash(openspec instructions proposal:*)",
+      "Bash(openspec instructions design:*)",
+      "Bash(openspec instructions specs:*)",
+      "Bash(openspec instructions tasks:*)",
+      "Bash(git -C /Users/vishnudutt/abhed status)",
+      "Bash(git -C /Users/vishnudutt/abhed diff --staged)",
+      "Bash(git -C /Users/vishnudutt/abhed log --oneline -5)",
+      "Bash(git -C /Users/vishnudutt/abhed add .gitignore .claude/ .metadata README.md analysis_options.yaml android/ ios/ lib/ linux/ macos/ openspec/ pubspec.lock pubspec.yaml test/ web/ windows/)"
+    ]
+  }
+}

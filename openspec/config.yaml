@@ -1,0 +1,26 @@
+schema: spec-driven
+
+context: |
+  Project: Abhed - A meditation and mindfulness app
+  Tech stack: Flutter (Dart), targeting iOS and Android
+  State management: TBD (to be decided during spec phase)
+  Backend: TBD (to be decided during spec phase)
+
+  App concept:
+  - Guided meditation sessions with timer
+  - Breathing exercises with visual guides
+  - Progress tracking and streaks
+  - Ambient sounds and background audio
+  - User profiles and preferences
+  - Daily mindfulness reminders
+
+rules:
+  specs:
+    - Use Given/When/Then format for scenarios
+    - Note platform-specific behavior for iOS and Android where relevant
+  design:
+    - Consider offline-first architecture
+    - Document Flutter widget hierarchy decisions
+  tasks:
+    - Include widget testing tasks
+    - Keep tasks focused and atomic
